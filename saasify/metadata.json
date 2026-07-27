@@ -1,0 +1,6 @@
+{
+  "name": "SaaSify",
+  "description": "SaaSify - Powerful features and precision tools for modern teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
