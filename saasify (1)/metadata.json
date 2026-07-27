@@ -1,0 +1,6 @@
+{
+  "name": "SaaSify",
+  "description": "Next-generation workflow automation platform with visual workflow engine, Gemini AI transformations, and 500+ integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
